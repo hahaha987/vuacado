@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+	<head>
+		<meta charset="UTF-8">
+			<title>Chương trình đào tạo - Gojo Edition</title>
+			<style>
+				body {
+				margin: 0;
+				padding: 20px;
+				font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+				min-height: 100vh;
+				display: flex;
+				justify-content: center;
+				align-items: flex-start;
+				position: relative;
+				background-color: #000;
+				}
+
+				.hinh-nen-gojo {
+				position: fixed;
+				top: 50%;
+				left: 50%;
+				transform: translate(-50%, -50%);
+				z-index: 0;
+				min-width: 100%;
+				min-height: 100%;
+				object-fit: cover;
+				}
+
+				.container {
+				position: relative;
+				z-index: 1;
+				background-color: rgba(255, 255, 255, 0.95);
+				padding: 25px 40px;
+				border-radius: 15px;
+				max-width: 550px; /* Bóp gọn lại hơn nữa */
+				margin-top: 40px;
+				border: 5px solid;
+				border-image: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet) 1;
+				animation: bay-nhe 4s ease-in-out infinite alternate, doi-mau 3s linear infinite;
+				box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+				}
+
+				@keyframes bay-nhe {
+				from { transform: translateY(0px); }
+				to { transform: translateY(15px); }
+				}
+
+				@keyframes doi-mau {
+				from { filter: hue-rotate(0deg); }
+				to { filter: hue-rotate(360deg); }
+				}
+
+				h3 { margin-top: 0; color: red; }
+				ul { line-height: 1.6; color: blue; font-weight: bold; }
+			</style>
+		</head>
+	<body>
+
+		<audio id="nhac-cua-vu" loop="">
+			<source src="l.mp3" type="audio/mpeg">
+    </audio>
+
+		<img src="https://sf-static.upanhlaylink.com/img/image_202604081a5945ff3598e305f56eb33a83399ac2.jpg" class="hinh-nen-gojo">
+
+			<div class="container">
+				<h3 align="center">CHƯƠNG TRÌNH ĐÀO TẠO THIẾT KẾ WEB</h3>
+				<p align="center" style="font-size: 11px; color: #555;">(Click vào trang để nghe nhạc l.mp3)</p>
+
+				<ul>
+					<li>Ngôn ngữ HTML & FrontPage.</li>
+					<li>Xử lý ảnh & Thiết kế giao diện PhotoShopCS.</li>
+					<li>DreamWeaver MX.</li>
+					<li>Khai thác và Quản trị Domain, Hosting.</li>
+					<li>Ngôn ngữ kịch bản JavaScript.</li>
+				</ul>
+
+				<p align="right" style="color: purple; font-style: italic; font-size: 14px;">
+					Mọi thông tin chi tiết xin liên hệ: Văn phòng giáo vụ.<br>
+            Tel: 08.8564258, Giaovu@netnam.vn
+        </p>
+			</div>
+
+			<script>
+				// Kích hoạt nhạc khi người dùng click
+				document.addEventListener('click', function() {
+				var music = document.getElementById('nhac-cua-vu');
+				music.play();
+				}, { once: true });
+			</script>
+
+		</body>
+</html>
